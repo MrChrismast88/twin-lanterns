@@ -1,3 +1,9 @@
+// Twin Lanterns hand-in program, written for this entry: it packages the
+// spot-the-difference game in game/ (three canvas-painted scenes, no assets,
+// no network) together with its four screenshots, then writes the dossier
+// the judge reads. Everything below that packaging step is the kit's own
+// starter machinery, kept because the gate rebuilds the dossier byte for
+// byte with the same vendored library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
